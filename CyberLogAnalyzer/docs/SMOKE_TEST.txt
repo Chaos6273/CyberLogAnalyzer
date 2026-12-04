@@ -1,0 +1,76 @@
+Console smoke test (load default log, detect, statistics, export, exit)
+Exit code: 0
+
+
+========================================
+          CYBERLOG ANALYZER
+========================================
+
+1. Load log file
+2. View all events
+3. Search events
+4. Detect suspicious activity
+5. Analyze IP addresses
+6. View security statistics
+7. Generate security report
+8. Save events
+9. Exit
+Select option: 
+Log path [data/security.log]: Loaded 11 events from data/security.log
+
+1. Load log file
+2. View all events
+3. Search events
+4. Detect suspicious activity
+5. Analyze IP addresses
+6. View security statistics
+7. Generate security report
+8. Save events
+9. Exit
+Select option: 
+
+SECURITY ALERTS: 
+[HIGH] Possible Brute Force attack | IP=203.0.113.10 | 5 failed login attempts (threshold 5)
+
+1. Load log file
+2. View all events
+3. Search events
+4. Detect suspicious activity
+5. Analyze IP addresses
+6. View security statistics
+7. Generate security report
+8. Save events
+9. Exit
+Select option: 
+Total events: 11
+Failed logins: 6
+FAILED_LOGIN: 6
+FILE_ACCESS: 2
+NETWORK: 1
+SUCCESS_LOGIN: 2
+
+1. Load log file
+2. View all events
+3. Search events
+4. Detect suspicious activity
+5. Analyze IP addresses
+6. View security statistics
+7. Generate security report
+8. Save events
+9. Exit
+Select option: 
+Report saved: data/reports/security-report-1795234354854.txt
+
+1. Load log file
+2. View all events
+3. Search events
+4. Detect suspicious activity
+5. Analyze IP addresses
+6. View security statistics
+7. Generate security report
+8. Save events
+9. Exit
+Select option: 
+Goodbye!
+
+STDERR:

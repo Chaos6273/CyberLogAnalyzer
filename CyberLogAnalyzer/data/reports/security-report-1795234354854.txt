@@ -1,0 +1,13 @@
+CYBERLOG ANALYZER - SECURITY REPORT
+Generated: 2026-11-21T04:12:34.853614568
+Events: 11
+Alerts: 1
+
+EVENT COUNTS
+FAILED_LOGIN: 6
+FILE_ACCESS: 2
+NETWORK: 1
+SUCCESS_LOGIN: 2
+
+SECURITY ALERTS
+[HIGH] Possible Brute Force attack | IP=203.0.113.10 | 5 failed login attempts (threshold 5)

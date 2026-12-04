@@ -1,0 +1,39 @@
+@startuml
+skinparam classAttributeIconSize 0
+interface Analyzable<T, R> { +analyze(data: List<T>): R }
+interface Exportable { +export(content: String, path: Path): void }
+abstract class LogEntry { -id: UUID -timestamp: LocalDateTime -sourceIp: String -details: String +getDescription(): String +toLogLine(): String }
+abstract class SecurityEvent { -severity: Severity +getEventType(): String }
+abstract class LoginEvent { -username: String }
+class FailedLoginEvent
+class SuccessfulLoginEvent
+class FileAccessEvent
+class NetworkEvent
+class SecurityAlert { -title: String -sourceIp: String -severity: Severity -evidence: String }
+LogEntry <|-- SecurityEvent
+SecurityEvent <|-- LoginEvent
+LoginEvent <|-- FailedLoginEvent
+LoginEvent <|-- SuccessfulLoginEvent
+SecurityEvent <|-- FileAccessEvent
+SecurityEvent <|-- NetworkEvent
+class Repository<T> { +save(item: T): void +findAll(): List<T> }
+class LogRepository
+Repository <|.. LogRepository
+class LogParser { +parseLine(line: String): LogEntry }
+interface DetectionStrategy { +detect(events: List<LogEntry>): List<SecurityAlert> }
+class BruteForceDetectionStrategy
+class SuspiciousIpStrategy
+DetectionStrategy <|.. BruteForceDetectionStrategy
+DetectionStrategy <|.. SuspiciousIpStrategy
+class LogAnalyzer { +analyze(events): List<SecurityAlert> }
+class ReportGenerator
+class ConsoleMenu
+class Main
+LogAnalyzer o-- DetectionStrategy
+LogAnalyzer ..> SecurityAlert
+LogRepository o-- LogEntry
+LogParser ..> LogEntry
+ConsoleMenu --> LogAnalyzer
+ConsoleMenu --> ReportGenerator
+Main --> ConsoleMenu
+@enduml

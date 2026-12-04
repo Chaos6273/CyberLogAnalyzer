@@ -1,0 +1,2 @@
+Compile check using javac --release 17
+PASS

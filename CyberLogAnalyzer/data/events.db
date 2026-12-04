@@ -1,0 +1,11 @@
+2026-11-21T08:00|SUCCESS_LOGIN|192.168.1.10|emil|Successful login
+2026-11-21T08:02|FAILED_LOGIN|203.0.113.10|admin|Invalid password
+2026-11-21T08:02:30|FAILED_LOGIN|203.0.113.10|admin|Invalid password
+2026-11-21T08:03|FAILED_LOGIN|203.0.113.10|root|Invalid password
+2026-11-21T08:03:30|FAILED_LOGIN|203.0.113.10|admin|Invalid password
+2026-11-21T08:04|FAILED_LOGIN|203.0.113.10|admin|Invalid password
+2026-11-21T08:05|FILE_ACCESS|192.168.1.10|emil|Opened /documents/report.pdf
+2026-11-21T08:06|NETWORK|198.51.100.24|system|Connection to unknown endpoint
+2026-11-21T08:07|FAILED_LOGIN|198.51.100.24|guest|Invalid password
+2026-11-21T08:08|SUCCESS_LOGIN|192.168.1.11|student|Successful login
+2026-11-21T08:09|FILE_ACCESS|192.168.1.11|student|Downloaded course material
